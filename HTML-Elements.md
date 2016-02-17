@@ -1,4 +1,3 @@
-#HTMLElements
 
 > CustomElements for usage in HTML
 
