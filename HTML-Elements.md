@@ -166,3 +166,48 @@
   </form-errors>
 </wk-form>
 ```
+
+##Validation
+
+```javascript
+
+export class MyPage {
+
+  validate(ensure) {
+    ensure('username')
+      .exists()
+      .isString()
+
+    ensure('password')
+      .exists()
+      .isString()
+      .isMax(20)
+      .isMin(6)
+
+    ensure('zipcode')
+      .exists()
+      .isZipcode()
+  }
+}
+
+```
+
+
+```html
+<template>
+  <wk-form>
+    <text-input name="username">
+      <label>Username</label>
+    </text-input>
+    <text-input name="zipcode">
+      <label>ZipCode</label>
+    </text-input>
+    <text-input name="password">
+      <label>Password</label>
+    </text-input>
+  </wk-form>
+</template>
+
+```
+
+
