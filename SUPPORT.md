@@ -1,7 +1,7 @@
 #WKSupport
 
 ```javascript
-export class WKPlatform {
+class WKPlatform {
   isIOS: Boolean;
   isOSX: Boolean;
   isAndroid: Boolean;
@@ -10,7 +10,7 @@ export class WKPlatform {
   name: String;       // current platform name <iphone | android | windows | osx>
 }
 
-export class WKBrowser {
+class WKBrowser {
   isChrome: Boolean;
   isFirefox: Boolean;
   isIE: Boolean;
@@ -20,7 +20,7 @@ export class WKBrowser {
   name: String;       // current browser name <chrome | firefox | ie | opera | safari>
 }
 
-export class WKDevice {
+class WKDevice {
   isHandheld: Boolean;  // mobile or tablet
   isMobile: Boolean;
   isTablet: Boolean;
