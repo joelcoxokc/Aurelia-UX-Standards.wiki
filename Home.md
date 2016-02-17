@@ -7,7 +7,8 @@
 ##Modified CSS/HTML Documentation
 
  - [SASS-HTML](SASS-HTML)
- - [HTMLAttributes](HTML Attributes)
+ - [HTML Attributes](HTML Attributes)
+ - [HTML Elements](HTML Elements)
 
 ##DOM Documentation
 
