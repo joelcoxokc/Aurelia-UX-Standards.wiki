@@ -1,5 +1,43 @@
 #DOM
 
+> replacement for the document API
+
+
+**AVOID USING window.document**
+
+##DOM API
+
+> The following Methods are the same as `document.${methodName}`;
+
+
+```Javascript
+
+
+DOM.Element                   == document.Element;
+DOM.SVGElement                == document.SVGElement;
+DOM.boundary                  == document.boundary;
+DOM.addEventListener          == document.addEventListener;
+DOM.removeEventListener       == document.removeEventListener;
+DOM.adoptNode                 == document.adoptNode;
+DOM.createTextNode            == document.createTextNode;
+DOM.createComment             == document.createComment;
+DOM.createDocumentFragment    == document.createDocumentFragment;
+DOM.createMutationObserver    == document.createMutationObserver;
+DOM.createCustomEvent         == document.createCustomEvent;
+DOM.dispatchEvent             == document.dispatchEvent;
+DOM.getComputedStyle          == document.getComputedStyle;
+DOM.getElementById            == document.getElementById;
+DOM.querySelectorAll          == document.querySelectorAll;
+DOM.nextElementSibling        == document.nextElementSibling;
+DOM.createTemplateFromMarkup  == document.createTemplateFromMarkup;
+DOM.appendNode                == document.appendNode;
+DOM.replaceNode               == document.replaceNode;
+DOM.removeNode                == document.removeNode;
+DOM.injectStyles              == document.injectStyles;
+
+```
+
+
 ##USAGE
 
 
@@ -104,40 +142,6 @@ export class MyElement {
 
 ```
 
-
-
-
-##DOM API
-
-> The following Methods are the same as `document.${methodName}`;
-
-
-```Javascript
-
-
-DOM.Element                   == document.Element;
-DOM.SVGElement                == document.SVGElement;
-DOM.boundary                  == document.boundary;
-DOM.addEventListener          == document.addEventListener;
-DOM.removeEventListener
-DOM.adoptNode                 == document.adoptNode;
-DOM.createTextNode            == document.createTextNode;
-DOM.createComment             == document.createComment;
-DOM.createDocumentFragment    == document.createDocumentFragment;
-DOM.createMutationObserver    == document.createMutationObserver;
-DOM.createCustomEvent         == document.createCustomEvent;
-DOM.dispatchEvent             == document.dispatchEvent;
-DOM.getComputedStyle          == document.getComputedStyle;
-DOM.getElementById            == document.getElementById;
-DOM.querySelectorAll          == document.querySelectorAll;
-DOM.nextElementSibling        == document.nextElementSibling;
-DOM.createTemplateFromMarkup  == document.createTemplateFromMarkup;
-DOM.appendNode                == document.appendNode;
-DOM.replaceNode               == document.replaceNode;
-DOM.removeNode                == document.removeNode;
-DOM.injectStyles              == document.injectStyles;
-
-```
 
 
 > Modified Methods Existing on DOM
