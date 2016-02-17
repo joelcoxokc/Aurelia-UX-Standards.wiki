@@ -4,7 +4,7 @@
 
 ## Color Attributes
 
-**There ** is one color attribute `color=""`;
+There is one color attribute `color=""`;
 
 **There are four possible value prefixes**
  - **bg-**  Colors the background
