@@ -29,7 +29,7 @@ $color-indigo:   $wk-secondary-blue;
 
 **Base context is set at 16**
 
-Base context means that `1rem === 16px`
+Base context sets `1rem = 16px`
 
 **Sass Breakpoints $variables**
 
