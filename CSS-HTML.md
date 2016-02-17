@@ -1,43 +1,34 @@
-#Attributes
+##Colors
 
+> WKCSS Uses Secondary Colors
 
-##Platform Targets
+Due to minimizing logic There are no Secondary Colors,
+**Secondary Colors have been renamed**
 
-###[show|hide-$platform]
+All Sass Variables like `wk-primary-red` have become `$color-red`;
 
-```html
+**Renamed Colors**
 
-<tag show-ios> <!-- Will show only on iOS -->
-<tag show-android> <!-- Will show only on Android -->
-
-<tag hide-ios> <!-- Will hide only on iOS -->
-<tag hide-android> <!-- Will hide only on Android -->
-
-```
-##Device Targets
-
-> These Are different tahn media queries
-> These attributes DO NOT RESPOND TO SCREEN SIZE
-
-###[show|hide-$device]
-
-> Devices <mobile | tablet | desktop>
-
-```html
-<tag show-mobile> <!-- Will show only on mobile devices -->
-<tag show-tablet> <!-- Will show only on tablet devices -->
-<tag show-desktop> <!-- Will show only on desktop devices -->
-
-<tag hide-mobile> <!-- Will hide only on mobile devices -->
-<tag hide-tablet> <!-- Will hide only on tablet devices -->
-<tag hide-desktop> <!-- Will hide only on desktop devices -->
+```scss
+$color-red: $wk-primary-red;
+$color-blue: $wk-primary-blue;
+$color-green: $wk-primary-green;
+$color-gray: $wk-primary-gray;
+$color-teal:   $wk-secondary-green;
+$color-orange:   $wk-secondary-orange;
+$color-purple:   $wk-secondary-purple;
+$color-indigo:   $wk-secondary-blue;
 ```
 
-##Screen Targets
+-----
+
+##Breakpoints
+
 
 > Screen sizes <xs | sm | md | lg | xl>
 
 **Base context is set at 16**
+
 Base context means that `1rem === 16px`
 
 **Sass Breakpoints $variables**
@@ -77,6 +68,94 @@ $screen-xl: 75rem; // 1200px
 }
 
 ```
+
+-----
+
+#Attributes
+
+> Utility Attributes for usage in HTML
+
+## Color Attributes
+
+**There ** is one color attribute `color=""`;
+
+**There are four possible value prefixes**
+ - **bg-**  Colors the background
+ - **text-** Colors the Text
+ - **bd-** Colors the Border
+ - **NO-PREFIX** No prefix will color the background and add the proper `white/black` Color for the background
+
+
+###Usage
+
+```html
+
+<tag color="text-red"> <!-- css: color: $color-red -->
+<tag color="bg-red">   <!-- css: background-color: $color-red -->
+<tag color="bd-red">   <!-- css: border-color: $color-red -->
+<tag color="red">      <!-- css: background-color: $color-red; color: white-->
+```
+
+**Use WKCSS Color Tints postfixing the value with numbers 1-3**
+ - For gray scale, post fix the value with numbers 1-6
+
+```html
+
+<tag color="text-red-1"> <!-- css: color: $color-red-1 -->
+<tag color="bg-red-2">   <!-- css: background-color: $color-red-2 -->
+<tag color="bd-red-3">   <!-- css: border-color: $color-red-3 -->
+<tag color="gray-6">      <!-- css: background-color: $color-gray-6; color: black-->
+```
+
+**You can also mix and attribute values
+
+```html
+
+<tag color="text-red-1 bg-green"> <!-- css: color: $color-red-1; background-color: $color-green-->
+```
+
+-----
+
+
+##Platform Targets
+
+###[show|hide-$platform]
+
+```html
+
+<tag show-ios> <!-- Will show only on iOS -->
+<tag show-android> <!-- Will show only on Android -->
+
+<tag hide-ios> <!-- Will hide only on iOS -->
+<tag hide-android> <!-- Will hide only on Android -->
+
+```
+
+-----
+
+##Device Targets
+
+> These Are different tahn media queries
+> These attributes DO NOT RESPOND TO SCREEN SIZE
+
+###[show|hide-$device]
+
+> Devices <mobile | tablet | desktop>
+
+```html
+<tag show-mobile> <!-- Will show only on mobile devices -->
+<tag show-tablet> <!-- Will show only on tablet devices -->
+<tag show-desktop> <!-- Will show only on desktop devices -->
+
+<tag hide-mobile> <!-- Will hide only on mobile devices -->
+<tag hide-tablet> <!-- Will hide only on tablet devices -->
+<tag hide-desktop> <!-- Will hide only on desktop devices -->
+```
+
+-----
+
+
+##Screen Targets
 
 ###[show|hide-$screen]
 
