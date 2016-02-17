@@ -1,4 +1,5 @@
 
+
 > CustomElements for usage in HTML
 
 
@@ -178,15 +179,15 @@ export class MyPage {
       .exists()
       .isString()
 
+    ensure('zipcode')
+      .exists()
+      .isZipcode();
+
     ensure('password')
       .exists()
       .isString()
       .isMax(20)
-      .isMin(6)
-
-    ensure('zipcode')
-      .exists()
-      .isZipcode()
+      .isMin(6);
   }
 }
 
