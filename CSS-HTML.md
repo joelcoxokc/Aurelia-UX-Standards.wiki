@@ -10,11 +10,11 @@ All Sass Variables like `wk-primary-red` have become `$color-red`;
 **Renamed Colors**
 
 ```scss
-$color-red: $wk-primary-red;
-$color-blue: $wk-primary-blue;
-$color-green: $wk-primary-green;
-$color-gray: $wk-primary-gray;
-$color-teal:   $wk-secondary-green;
+$color-red:      $wk-primary-red;
+$color-blue:     $wk-primary-blue;
+$color-green:    $wk-primary-green;
+$color-gray:     $wk-primary-gray;
+$color-teal:     $wk-secondary-green;
 $color-orange:   $wk-secondary-orange;
 $color-purple:   $wk-secondary-purple;
 $color-indigo:   $wk-secondary-blue;
