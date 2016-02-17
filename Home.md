@@ -6,7 +6,7 @@
 
 ##Modified CSS/HTML Documentation
 
- - [SASS-HTML](SASS-HTML)
+ - [SASS](SASS-HTML)
  - [HTML Attributes](HTML Attributes)
  - [HTML Elements](HTML Elements)
 
