@@ -1,4 +1,3 @@
-#HTMLAttributes
 
 > Utility Attributes for usage in HTML
 
