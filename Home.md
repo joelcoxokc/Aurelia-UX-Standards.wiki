@@ -1,5 +1,3 @@
-#Aurelia-UX-Standards
-
 ##Documentation For WKCSS Library
 
  - [Getting Started](https://cdn.wolterskluwer.io/wk.css/0.15.x/index.html)
