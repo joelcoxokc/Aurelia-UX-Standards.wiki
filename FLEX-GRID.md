@@ -3,7 +3,13 @@
 
 #WK Flex Layout
 
+##Markup Example
+
 ![Example Image](https://github.com/joelcoxokc/Aurelia-UX-Standards/blob/master/flexbox-example.png)
+
+##Column Masonry Example
+
+![Column Masonry Example](https://github.com/joelcoxokc/Aurelia-UX-Standards/blob/master/column-masonry.png)
 
 ## Warning
 
