@@ -5,8 +5,9 @@
  - [Sass](https://cdn.wolterskluwer.io/wk.css/0.15.x/docs/index.html)
 
 ##Modified CSS/HTML Documentation
-
+ 
  - [SASS-CSS](SASS-CSS)
+ - [FLEX-GRID](FLEX-GRID)
  - [HTML Attributes](HTML Attributes)
  - [HTML Elements](HTML Elements)
 
