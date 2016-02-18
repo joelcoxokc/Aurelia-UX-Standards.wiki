@@ -3,7 +3,7 @@
 
 #WK Flex Layout
 
-
+![Example Image](https://github.com/joelcoxokc/Aurelia-UX-Standards/blob/master/flexbox-example.png)
 
 ## Warning
 
