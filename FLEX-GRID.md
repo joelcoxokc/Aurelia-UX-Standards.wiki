@@ -1,5 +1,6 @@
 
 
+
 #WK Flex Layout
 
 ## Warning
@@ -222,31 +223,31 @@ In this example, the first two divs will take up the first half of the screen, w
 
 ```scss
 
-@include from-screen(xs){
+@include breakpoint(xs){
     [flex~="#{$basis}-xs"] {
         @include flex(0 0 $basis);
     }
 }
 
-@include from-screen(sm){
+@include breakpoint(sm){
     [flex~="#{$basis}-sm"] {
         @include flex(0 0 $basis);
     }
 }
 
-@include from-screen(md){
+@include breakpoint(md){
     [flex~="#{$basis}-md"] {
         @include flex(0 0 $basis);
     }
 }
 
-@include from-screen(lg){
+@include breakpoint(lg){
     [flex~="#{$basis}-lg"] {
         @include flex(0 0 $basis);
     }
 }
 
-@include from-screen(xl){
+@include breakpoint(xl){
     [flex~="#{$basis}-xl"] {
         @include flex(0 0 $basis);
     }
