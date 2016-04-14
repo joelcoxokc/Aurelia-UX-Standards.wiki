@@ -69,32 +69,32 @@
 
 ```html
 
-<text-input>
+<control-text>
   <label>Label</label>
   <help>Help Message</help>
   <ADA-message>Input your fist Name</ADA-message>
   <error name="noValue"> Value Required</error>
   <error name="wrongValue"> Invalid value</error>
-</text-input>
+</control-text>
 
 <!-- Resizable -->
-<text-input resizable></text-input>
+<control-text resizable></control-text>
 
 <!-- Disabled -->
-<text-input disabled></text-input>
+<control-text disabled></control-text>
 
 <!-- Required -->
-<text-input required></text-input>
+<control-text required></control-text>
 
 <!-- Typeahead -->
-<text-input>
+<control-text>
   <label>Search</label>
   <input-details>
     <option></option>
   </input-details>
   <!-- or -->
   <input-details data.bind="inputData"></input-details>
-</text-input>
+</control-text>
 
 ```
 
@@ -102,26 +102,26 @@
 ## RadioInputElement
 
 ```html
-<radio-input>
+<control-radio>
   <label>Some Radio</label>
   <help>Help Message</help>
   <ADA-message>Input your fist Name</ADA-message>
   <error name="noValue"> Value Required</error>
   <error name="wrongValue"> Invalid value</error>
-</radio-input>
+</control-radio>
 
 ```
 
 ## CheckboxInputElement
 
 ```html
-<checkbox-input>
+<control-checkbox>
   <label>Some Radio</label>
   <help>Help Message</help>
   <ADA-message>Input your fist Name</ADA-message>
   <error name="noValue"> Value Required</error>
   <error name="wrongValue"> Invalid value</error>
-</checkbox-input>
+</control-checkbox>
 
 ```
 
@@ -129,13 +129,13 @@
 ## SwitchInputElement
 
 ```html
-<switch-input>
+<control-switch>
   <label>Some Radio</label>
   <help>Help Message</help>
   <ADA-message>Input your fist Name</ADA-message>
   <error name="noValue"> Value Required</error>
   <error name="wrongValue"> Invalid value</error>
-</switch-input>
+</control-switch>
 ```
 
 
@@ -147,16 +147,16 @@
 <wk-form>
 
   <form-group>
-    <text-input></text-input>
-    <text-input></text-input>
-    <text-input></text-input>
-    <checkbox-input></checkbox-input>
-    <switch-input></switch-input>
+    <control-text></control-text>
+    <control-text></control-text>
+    <control-text></control-text>
+    <control-checkbox></control-checkbox>
+    <control-switch></switch-input>
   </form-group>
 
   <form-group>
     <div></div>
-    <text-input></text-input>
+    <control-text></control-text>
   </form-group>
 
   <ADA-messages>
@@ -197,15 +197,15 @@ export class MyPage {
 ```html
 <template>
   <wk-form>
-    <text-input name="username">
+    <control-text name="username">
       <label>Username</label>
-    </text-input>
-    <text-input name="zipcode">
+    </control-text>
+    <control-text name="zipcode">
       <label>ZipCode</label>
-    </text-input>
-    <text-input name="password">
+    </control-text>
+    <control-text name="password">
       <label>Password</label>
-    </text-input>
+    </control-text>
   </wk-form>
 </template>
 
